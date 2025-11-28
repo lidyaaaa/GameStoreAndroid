@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GameStore</string>
+
+    <!-- Login & Register -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="no_account">Don\'t have an account? Register here</string>
+    <string name="have_account">Already have an account? Login here</string>
+
+    <!-- Game CRUD -->
+    <string name="add_game">Add Game</string>
+    <string name="edit_game">Edit Game</string>
+    <string name="save">Save</string>
+    <string name="select_image">Select Image</string>
+    <string name="game_title">Game Title</string>
+    <string name="description">Description</string>
+    <string name="price">Price</string>
+    <string name="category">Category</string>
+    <string name="game_image">Game image</string>
+    <string name="no_image_selected">No image selected</string>
+
+    <!-- Tambahan untuk MainActivity -->
+    <string name="logout">Logout</string>
+    <string name="no_games">No games available</string>
+    <string name="add_first_game">Tap + to add your first game</string>
+</resources>
